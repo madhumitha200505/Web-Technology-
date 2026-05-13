@@ -1,0 +1,180 @@
+<!-- =========================
+ File: index.html
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="assign1.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body{
+            scroll-behavior: smooth;
+        }
+
+        h2{
+            border-bottom: 2px solid #0d6efd;
+            padding-bottom: 5px;
+        }
+
+        /* Responsive Layout */
+        @media screen and (max-width: 768px){
+            nav ul{
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile{
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <!-- College Logo -->
+        <img src="https://ksrct.ac.in/assets/images/home/KSRCT%20logo.png"
+             alt="College Logo"
+             class="logo">
+
+        <h1>Student Portfolio</h1>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul>
+                <li><a href="#profile">Profile</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#internship">Internship</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Student Profile Section -->
+    <section id="profile" class="profile">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+             alt="Student Photo"
+             class="student-img">
+
+        <div>
+            <h2>Student Profile</h2>
+
+            <p>
+                Name : <strong>Madhu Mitha P</strong>
+            </p>
+
+            <p>
+                Course : MCA
+            </p>
+
+            <p>
+                College : K.S. Rangasamy College of Technology
+            </p>
+
+            <p>
+                Career Objective :
+                To become a successful software developer and build
+                innovative web applications.
+            </p>
+
+            <!-- Hyperlink -->
+            <p>
+                LinkedIn :
+                <a href="https://www.linkedin.com"
+                   target="_blank">
+                   Visit Profile
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <!-- Lists -->
+        <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React JS</li>
+            <li>MongoDB</li>
+            <li>TypeScript</li>
+        </ul>
+    </section>
+
+    <!-- Project Details Table -->
+    <section id="projects">
+        <h2>Project Details</h2>
+
+        <!-- Table -->
+        <table>
+            <tr>
+                <th>S.No</th>
+                <th>Project Name</th>
+                <th>Technology</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Student Grade Calculator</td>
+                <td>Java</td>
+                <td>Completed</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Smart Attendance System</td>
+                <td>Python & AI</td>
+                <td>Ongoing</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Portfolio Website</td>
+                <td>HTML & CSS</td>
+                <td>Completed</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Internship Details Section -->
+<section id="internship">
+    <h2>Internship Details</h2>
+
+    <table>
+        <tr>
+            <th>Company Name</th>
+            <th>Domain</th>
+            <th>Duration</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Astroblack Technologies</td>
+            <td>FullStack Development</td>
+            <td>3 month</td>
+            <td>Completed</td>
+        </tr>
+    </table>
+
+    <br>
+</section>
+
+    <footer>
+        <p>© 2026 Student Portfolio Webpage</p>
+    </footer>
+
+</body>
+</html>
